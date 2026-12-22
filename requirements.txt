@@ -13,7 +13,7 @@ pytest
 cma
 
 # 3rd party libraries
-pymatching==2.1.0
+pymatching>=2.3
 stim
 
 # Personal project dependencies
